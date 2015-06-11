@@ -1,5 +1,3 @@
-# Getting Stated
-
 Onebox Api Doc works with Rails 4.2.1 and above. You can add it to your Gemfile with:
 
     gem 'onebox_api_doc'
