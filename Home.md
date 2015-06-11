@@ -1,1 +1,1 @@
-[Getting Stated](https://github.com/piya23300/onebox-api-doc/wiki/Getting-Stated)
+* [Getting Stated](https://github.com/piya23300/onebox-api-doc/wiki/Getting-Stated)
